@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thomasgpeters.github.io/imagery-service-center-site/sitemap.xml
