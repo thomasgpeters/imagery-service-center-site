@@ -47,6 +47,16 @@ img { max-width: 100%; }
 .swatch { width: 14px; height: 14px; border-radius: 50%; border: 1px solid var(--line); flex: none; }
 .btn-theme { color: var(--ink); border: 1px solid var(--line); min-height: 44px; }
 
+/* A day in the life: the hours down the side, joined by a line */
+.day-band { background: var(--surface-2); }
+.day { list-style: none; margin: 32px 0 20px; padding: 0; display: grid; gap: 0 clamp(28px, 4vw, 56px); }
+.day li { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 0 28px; position: relative; padding-bottom: 26px; }
+.day time { font-weight: 700; color: var(--brand); text-align: right; padding-top: 2px; font-variant-numeric: tabular-nums; }
+.day li::before { content: ""; position: absolute; left: 105px; top: 8px; bottom: -8px; width: 2px; background: var(--brand); opacity: .35; }
+.day li::after { content: ""; position: absolute; left: 99px; top: 8px; width: 14px; height: 14px; border-radius: 50%; background: var(--surface-2); border: 4px solid var(--brand); }
+.day li:last-child::before { display: none; }
+.day h3 { font-size: 19px; margin-bottom: 4px; } .day p { margin: 0; color: var(--muted); max-width: 62ch; }
+
 /* Hero */
 .hero { background: var(--hero-bg); color: var(--hero-ink); }
 .hero .lead-text { color: var(--hero-muted); }
